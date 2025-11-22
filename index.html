@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mantenimiento de Consorcios - Edifiserv</title>
+
+  <!-- CSS externo -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <div class="navbar-wrapper">
+    <div class="navbar">
+      <div class="navbar-left">
+        <div class="logo-circle">E</div>
+        <div class="brand-text">
+          <span class="brand-name">Edifiserv</span>
+          <span class="brand-tagline">Mantenimiento de edificios y consorcios</span>
+        </div>
+      </div>
+
+      <div class="navbar-right" id="navbarRight">
+        <nav class="nav-links">
+          <a href="#servicios" class="nav-link">Servicios</a>
+          <a href="#como-trabajamos" class="nav-link">Cómo trabajamos</a>
+          <a href="#nosotros" class="nav-link">Nosotros</a>
+          <a href="#contacto" class="nav-link">Contacto</a>
+        </nav>
+        <button class="btn-cta" type="button"
+          onclick="document.getElementById('contacto').scrollIntoView({behavior:'smooth'})">
+          Obtener presupuesto
+        </button>
+        <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <main class="page">
+    <!-- HERO + CARRUSEL -->
+    <section id="inicio" class="hero">
+      <div class="hero-layout">
+        <div>
+          <div class="hero-badge">
+            <span>Servicio integral de mantenimiento</span>
+          </div>
+          <h1 class="hero-title">
+            Un solo contacto para mantener tu edificio en perfecto estado.
+          </h1>
+          <p class="hero-text">
+            Mantenimiento general de consorcios, departamentos y empresas:
+            plomería, electricidad, pintura, albañilería, destapaciones y más.
+            Nos enfocamos en resolver rápido, prolijo y sin sorpresas.
+          </p>
+
+          <div class="hero-pills">
+            <div class="hero-pill">Atención a administradores</div>
+            <div class="hero-pill">Planes mensuales de mantenimiento</div>
+            <div class="hero-pill">Trabajos puntuales y urgencias menores</div>
+          </div>
+
+          <div class="hero-actions">
+            <button class="btn-cta" type="button"
+              onclick="document.getElementById('contacto').scrollIntoView({behavior:'smooth'})">
+              Obtener presupuesto ahora
+            </button>
+            <button class="btn-secondary" type="button"
+              onclick="document.getElementById('servicios').scrollIntoView({behavior:'smooth'})">
+              Ver servicios
+            </button>
+          </div>
+
+          <p class="hero-note">
+            <strong>Ideal para:</strong> consorcios,propietarios que alquilan,
+            oficinas y locales.
+          </p>
+        </div>
+
+        <div class="carousel" id="carousel">
+          <div class="carousel-track">
+            <div class="carousel-slide">
+              <div class="slide-bg"
+                style="background-image: url('https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1200&q=80');">
+              </div>
+              <div class="carousel-content">
+                <div>
+                  <div class="carousel-tag">Espacios comunes</div>
+                  <h3 class="carousel-title">Pasillos, halls y accesos siempre presentables.</h3>
+                  <p class="carousel-text">
+                    Pintura, luminarias, puertas y detalles para que la primera
+                    impresión del edificio sea siempre impecable.
+                  </p>
+                </div>
+                <div class="carousel-bottom">
+                  <div class="carousel-badges">
+                    <span class="carousel-badge">Pintura y terminaciones</span>
+                    <span class="carousel-badge">Iluminación LED</span>
+                  </div>
+                  <span>Ideal para consorcios con mucho tránsito diario.</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-slide">
+              <div class="slide-bg"
+                style="background-image: url('https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=1200&q=80');">
+              </div>
+              <div class="carousel-content">
+                <div>
+                  <div class="carousel-tag">Plomería y filtraciones</div>
+                  <h3 class="carousel-title">Actuamos rápido para evitar daños mayores.</h3>
+                  <p class="carousel-text">
+                    Pérdidas visibles, mochilas, flexibles y destapaciones
+                    simples: intervenimos antes de que el problema crezca.
+                  </p>
+                </div>
+                <div class="carousel-bottom">
+                  <div class="carousel-badges">
+                    <span class="carousel-badge">Baños y cocinas</span>
+                    <span class="carousel-badge">Revisión preventiva</span>
+                  </div>
+                  <span>Atención a reclamos dentro del edificio.</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-slide">
+              <div class="slide-bg"
+                style="background-image: url('https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80');">
+              </div>
+              <div class="carousel-content">
+                <div>
+                  <div class="carousel-tag">Electricidad básica</div>
+                  <h3 class="carousel-title">Instalaciones seguras y bien mantenidas.</h3>
+                  <p class="carousel-text">
+                    Cambio de tomas, teclas, luminarias y tableros simples para
+                    que todo funcione como debe.
+                  </p>
+                </div>
+                <div class="carousel-bottom">
+                  <div class="carousel-badges">
+                    <span class="carousel-badge">Áreas comunes</span>
+                    <span class="carousel-badge">Departamentos</span>
+                  </div>
+                  <span>Trabajos domiciliarios de baja complejidad.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-controls">
+            <div class="carousel-dots" id="carouselDots"></div>
+            <button class="carousel-btn" id="prevSlide" aria-label="Anterior">‹</button>
+            <button class="carousel-btn" id="nextSlide" aria-label="Siguiente">›</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="servicios" class="services-section">
+      <h2 class="section-title">Servicios</h2>
+      <p class="section-subtitle">
+        Cubrimos los trabajos más frecuentes que necesitan los edificios para
+        seguir funcionando sin interrupciones. Cada tarjeta muestra un resumen
+        del alcance del servicio.
+      </p>
+
+      <div class="services-grid" id="servicesGrid">
+        <!-- PLOMERÍA -->
+        <article class="service-card" data-service="plomeria">
+          <div class="service-header">
+            <div class="service-icon">🚰</div>
+            <div>
+              <h3 class="service-title">Plomería</h3>
+              <div class="service-chip">Baños, cocinas y cañerías</div>
+            </div>
+          </div>
+          <div class="service-description">
+            <div class="service-description-inner">
+              Reparación de pérdidas visibles, cambio de flexibles, mochilas,
+              griferías y accesorios. Destapaciones simples en baños y cocinas
+              antes de que generen daños mayores.
+            </div>
+          </div>
+          <div class="service-footer">
+            <span>Reparaciones rápidas y preventivas.</span>
+            <button class="service-btn" type="button">
+              <span>+</span> Ver detalle
+            </button>
+          </div>
+        </article>
+
+        <!-- PINTURERÍA -->
+        <article class="service-card" data-service="pintureria">
+          <div class="service-header">
+            <div class="service-icon">🎨</div>
+            <div>
+              <h3 class="service-title">Pinturería</h3>
+              <div class="service-chip">Espacios comunes y retoques</div>
+            </div>
+          </div>
+          <div class="service-description">
+            <div class="service-description-inner">
+              Pintura de pasillos, halls, escaleras y sectores puntuales.
+              Reparación de revoques sueltos, manchas de humedad ya tratada y
+              retoques para mantener la estética del edificio.
+            </div>
+          </div>
+          <div class="service-footer">
+            <span>Primera impresión prolija y cuidada.</span>
+            <button class="service-btn" type="button">
+              <span>+</span> Ver detalle
+            </button>
+          </div>
+        </article>
+
+        <!-- ALBAÑILERÍA -->
+        <article class="service-card" data-service="albanileria">
+          <div class="service-header">
+            <div class="service-icon">🧱</div>
+            <div>
+              <h3 class="service-title">Albañilería</h3>
+              <div class="service-chip">Reparaciones ligeras</div>
+            </div>
+          </div>
+          <div class="service-description">
+            <div class="service-description-inner">
+              Reparación de revoques, pequeñas grietas, zócalos, juntas y
+              terminaciones. Ajustes en pisos sueltos o roturas menores en
+              sectores puntuales.
+            </div>
+          </div>
+          <div class="service-footer">
+            <span>Detalles que evitan reclamos y filtraciones.</span>
+            <button class="service-btn" type="button">
+              <span>+</span> Ver detalle
+            </button>
+          </div>
+        </article>
+
+        <!-- ELECTRICIDAD -->
+        <article class="service-card" data-service="electricidad">
+          <div class="service-header">
+            <div class="service-icon">💡</div>
+            <div>
+              <h3 class="service-title">Electricidad básica</h3>
+              <div class="service-chip">Tomas, llaves y luminarias</div>
+            </div>
+          </div>
+          <div class="service-description">
+            <div class="service-description-inner">
+              Cambio de tomas, teclas, portalámparas, tubos y plafones. Revisión
+              de tableros simples en sectores comunes y dentro de unidades
+              cuando se acuerda con la administración.
+            </div>
+          </div>
+          <div class="service-footer">
+            <span>Instalaciones seguras y ordenadas.</span>
+            <button class="service-btn" type="button">
+              <span>+</span> Ver detalle
+            </button>
+          </div>
+        </article>
+
+        <!-- DESTAPACIONES -->
+        <article class="service-card" data-service="destapacion">
+          <div class="service-header">
+            <div class="service-icon">🌀</div>
+            <div>
+              <h3 class="service-title">Destapaciones simples</h3>
+              <div class="service-chip">Desagües y rejillas</div>
+            </div>
+          </div>
+          <div class="service-description">
+            <div class="service-description-inner">
+              Destapaciones domiciliarias de baja complejidad en cocinas,
+              baños, rejillas y pluviales accesibles. Para trabajos pesados de
+              cloaca general, coordinamos con especialistas externos.
+            </div>
+          </div>
+          <div class="service-footer">
+            <span>Intervenimos antes del colapso total.</span>
+            <button class="service-btn" type="button">
+              <span>+</span> Ver detalle
+            </button>
+          </div>
+        </article>
+
+        <!-- OTROS -->
+        <article class="service-card" data-service="otros">
+          <div class="service-header">
+            <div class="service-icon">🛠️</div>
+            <div>
+              <h3 class="service-title">Otros trabajos</h3>
+              <div class="service-chip">Ajustes y tareas generales</div>
+            </div>
+          </div>
+          <div class="service-description">
+            <div class="service-description-inner">
+              Ajuste de puertas y cerraduras simples, burletes, cierrapuertas,
+              cambio de accesorios, pequeñas mejoras dentro de departamentos y
+              coordinación con profesionales matriculados cuando se requiere.
+            </div>
+          </div>
+          <div class="service-footer">
+            <span>Soluciones prácticas para el día a día.</span>
+            <button class="service-btn" type="button">
+              <span>+</span> Ver detalle
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CÓMO TRABAJAMOS -->
+    <section id="como-trabajamos">
+      <h2 class="section-title">Cómo trabajamos</h2>
+      <p class="section-subtitle">
+        Mantenemos un proceso claro para administradores, encargados y
+        propietarios. El objetivo es reducir el ida y vuelta y que todos sepan
+        qué se va a hacer, cuándo y en qué condiciones.
+      </p>
+
+      <div class="steps-wrapper">
+        <div class="steps-intro">
+          <h3>Un flujo pensado para consorcios.</h3>
+          <p>
+            Cada intervención se registra y se comunica a la administración o al
+            responsable designado. Así se evita la típica confusión de “nadie
+            me avisó” o “no sabía que habían ido”.
+          </p>
+          <p>
+            Podemos trabajar por trabajos puntuales o bajo un plan mensual con
+            visitas programadas, ideal para edificios con alto movimiento.
+          </p>
+        </div>
+
+        <div class="steps-list">
+          <div class="step-item">
+            <div class="step-icon">📋</div>
+            <div>
+              <div class="step-content-title">RELEVAMIENTO Y PRESUPUESTO</div>
+              <div class="step-content-text">
+                Recibimos el reclamo o la necesidad de mantenimiento. Cuando es
+                necesario, hacemos una visita al edificio para relevar la
+                situación y emitir un presupuesto claro por trabajo o paquete.
+              </div>
+            </div>
+          </div>
+
+          <div class="step-item">
+            <div class="step-icon">💰</div>
+            <div>
+              <div class="step-content-title">APROBACIÓN Y COORDINACIÓN</div>
+              <div class="step-content-text">
+                Una vez aprobado el presupuesto, coordinamos día y horario con la
+                administración, el encargado y/o el propietario, definiendo
+                también la forma de pago y el alcance exacto de los trabajos.
+              </div>
+            </div>
+          </div>
+
+          <div class="step-item">
+            <div class="step-icon">🧱</div>
+            <div>
+              <div class="step-content-title">EJECUCIÓN DEL TRABAJO</div>
+              <div class="step-content-text">
+                Realizamos los trabajos acordados priorizando prolijidad,
+                seguridad y el menor impacto posible en la rutina del edificio.
+                Finalizada la tarea, se limpian las áreas intervenidas.
+              </div>
+            </div>
+          </div>
+
+          <div class="step-item">
+            <div class="step-icon">🔁</div>
+            <div>
+              <div class="step-content-title">SEGUIMIENTO Y CIERRE</div>
+              <div class="step-content-text">
+                Informamos a la administración el trabajo realizado y, si es
+                necesario, hacemos un seguimiento posterior. En planes
+                mensuales, se llevan registros por visita y tarea ejecutada.
+              </div>
+            </div>
+          </div>
+
+          <div class="step-item">
+            <div class="step-icon">✉️</div>
+            <div>
+              <div class="step-content-title">FEEDBACK</div>
+              <div class="step-content-text">
+                Tomamos comentarios del encargado, propietarios y administración
+                para mejorar tiempos de respuesta y la organización de futuros
+                trabajos en el edificio.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NOSOTROS -->
+    <section id="nosotros">
+      <h2 class="section-title">Nosotros</h2>
+      <p class="section-subtitle">
+        Combinamos la mirada técnica con el entendimiento de cómo funciona un
+        consorcio en el día a día. El objetivo es que tanto la administración
+        como los vecinos tengan un único contacto confiable.
+      </p>
+
+      <div class="about-content">
+        <div class="about-text">
+          <p>
+            Edifiserv nace con la idea de simplificar el mantenimiento de
+            edificios y consorcios: en lugar de coordinar con múltiples
+            proveedores, concentrás todo en un solo servicio que entiende la
+            dinámica del edificio y la realidad de los administradores.
+          </p>
+          <br />
+          <div class="about-highlight">
+            Trabajamos con enfoque en
+            <strong>prevención</strong>: arreglar antes de que se convierta en
+            urgencia es más económico para el consorcio y genera menos tensión
+            entre vecinos.
+            <div class="about-tag-row">
+              <span class="about-tag">Comunicación clara</span>
+              <span class="about-tag">Registro de trabajos</span>
+              <span class="about-tag">Flexibilidad horaria</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="about-card">
+          <div class="about-card-header">
+            <span>Por qué elegirnos</span>
+            <span>Servicio orientado a consorcios</span>
+          </div>
+          <p>
+            Nos integramos a la forma de trabajo del administrador: WhatsApp,
+            mail o planillas compartidas para registrar cada intervención.
+          </p>
+          <div class="about-metrics">
+            <div class="metric">
+              <strong>+X</strong>
+              <span>Edificios atendidos en forma recurrente.</span>
+            </div>
+            <div class="metric">
+              <strong>+Y</strong>
+              <span>Trabajos resueltos entre áreas comunes y unidades.</span>
+            </div>
+            <div class="metric">
+              <strong>24/48h</strong>
+              <span>Plazo habitual de respuesta en reclamos menores.</span>
+            </div>
+          </div>
+          <p>
+            Según el tipo de edificio podemos armar un
+            <strong>plan mensual</strong> o trabajar sólo por pedidos
+            puntuales, siempre con presupuesto previo y alcance definido.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto">
+      <h2 class="section-title">Contacto / Obtener presupuesto</h2>
+      <p class="section-subtitle">
+        Contanos brevemente qué necesita tu edificio y te respondemos con una
+        propuesta clara. Si ya sos administrador, podemos coordinar una visita
+        para evaluar el estado general y armar un plan.
+      </p>
+
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <p>
+            Cuanta más información nos envíes, más preciso será el presupuesto:
+            tipo de edificio, cantidad de unidades, principales problemas
+            actuales y si te interesa un plan mensual o sólo trabajos
+            puntuales.
+          </p>
+          <div class="contact-badges">
+            <span class="contact-badge">Edificios residenciales</span>
+            <span class="contact-badge">Locales y oficinas</span>
+            <span class="contact-badge">Planes para consorcios</span>
+          </div>
+          <p>
+            También podés escribirnos directamente por WhatsApp si preferís
+            enviar fotos o videos de la zona a intervenir.
+          </p>
+          <br />
+          <p><strong>Tel / WhatsApp:</strong> +54 11 0000-0000</p>
+          <p><strong>Email:</strong> contacto@edifiserv.com</p>
+          <p><strong>Zona de trabajo:</strong> CABA y alrededores (ajustar según tu zona real).</p>
+        </div>
+
+        <form id="contactForm">
+          <div class="form-row">
+            <div>
+              <label for="nombre">Nombre y apellido</label>
+              <input id="nombre" type="text" placeholder="Ej: Juan Gómez" required />
+            </div>
+            <div>
+              <label for="rol">Rol</label>
+              <select id="rol" required>
+                <option value="">Seleccioná una opción</option>
+                <option value="administrador">Administrador de consorcio</option>
+                <option value="propietario">Propietario</option>
+                <option value="inquilino">Inquilino</option>
+                <option value="empresa">Empresa / Local</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div>
+              <label for="telefono">Teléfono / WhatsApp</label>
+              <input id="telefono" type="tel" placeholder="Ej: 11 1234-5678" required />
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input id="email" type="email" placeholder="Ej: contacto@ejemplo.com" />
+            </div>
+          </div>
+
+          <div>
+            <label for="direccion">Edificio / Dirección</label>
+            <input id="direccion" type="text" placeholder="Ej: Av. Siempre Viva 123, Piso 4" />
+          </div>
+
+          <div class="form-row">
+            <div>
+              <label for="servicioInteres">Servicio principal de interés</label>
+              <select id="servicioInteres">
+                <option value="">Seleccioná una opción</option>
+                <option value="plomeria">Plomería</option>
+                <option value="pintureria">Pinturería</option>
+                <option value="albanileria">Albañilería</option>
+                <option value="electricidad">Electricidad básica</option>
+                <option value="destapacion">Destapaciones simples</option>
+                <option value="mantenimiento-general">Mantenimiento general / Plan mensual</option>
+                <option value="otros">Otros</option>
+              </select>
+            </div>
+            <div>
+              <label for="horario">Horario preferido de contacto</label>
+              <input id="horario" type="text" placeholder="Ej: Mañana / Tarde" />
+            </div>
+          </div>
+
+          <div>
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje"
+              placeholder="Contanos brevemente qué necesita tu edificio, problemas actuales y si ya cuentan con encargado."></textarea>
+          </div>
+
+          <div class="form-footer">
+            <span>Los datos se utilizarán sólo para responder tu consulta.</span>
+            <button class="btn-submit" type="submit">Enviar consulta</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <span>© <span id="year"></span> Edifiserv · Mantenimiento de edificios y consorcios.</span>
+      <span>Diseño base editable a medida de tu marca.</span>
+    </footer>
+  </main>
+
+  <!-- JS externo -->
+  <script src="script.js"></script>
+</body>
+</html>
